@@ -40,3 +40,11 @@ Thumbs.db
 desktop.ini
 # PowerPoint source files (used to create project diagrams)
 *.pptx
+text
+# Credentials with prefixes (e.g. cdse_credentials.txt)
+*credentials*
+*secret*
+
+# Downloaded FRP data
+*.csv.gz
+data/raw/frp/
